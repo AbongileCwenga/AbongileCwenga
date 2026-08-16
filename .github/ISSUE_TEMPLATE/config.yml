@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://github.com/AbongileCwenga/AbongileCwenga/wiki
+    about: Check our documentation for guides and FAQs
+  - name: Discussions
+    url: https://github.com/AbongileCwenga/AbongileCwenga/discussions
+    about: Join discussions for general questions and community support
